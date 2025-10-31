@@ -1,0 +1,13 @@
+package H1;
+
+public class H1_main {
+
+	public static void main(String[] args) {int z = 18;if (z > 10) {System.out.println("Der Wert von z ist: " + z);
+        z = z - 10;
+    }System.out.println("Der Wert von z ist: " + z);
+		// TODO Auto-generated method stub
+
+	
+    }
+
+}
